@@ -15,7 +15,8 @@ const page = () => {
         <h3>Featured Events</h3>
         <ol className='events'>
              {events.map((event)=>(
-                <li key={event.title}>
+                <li key={
+                event.title}>
                   <EventCards {...event}/> 
                   </li>
              ))}
